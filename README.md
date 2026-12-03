@@ -30,6 +30,12 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma en CESUR, con e
 ![Claude](https://img.shields.io/badge/Claude%20+%20MCP-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
 
+#### Videojuegos
+
+![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=flat&logo=godotengine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-355570?style=flat&logo=godotengine&logoColor=white)
+![Shaders](https://img.shields.io/badge/Shaders-5C2D91?style=flat)
+
 #### Herramientas
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -39,6 +45,14 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma en CESUR, con e
 ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white)
 
 ## Proyectos destacados
+
+### Drowned · videojuego 3D en Godot *(en desarrollo, repositorio privado)*
+
+Aventura 3D cozy de introspección: un mundo inundado que representa la mente del protagonista, que rueda sobre el mar dentro de una bola de agua guiado por una orca, su consciencia. Las paredes que bloquean el camino son los atascos en su cabeza, y el jugador las rompe para avanzar.
+
+Yo me encargo del diseño del juego, la historia y las pruebas, y desarrollo el código trabajando con IA (Claude Code). Ya tiene tres capítulos, sombreados propios (océano, niebla, cielo, estilo toon), textos en español e inglés y más de 100 pruebas automáticas que se ejecutan con cada cambio.
+
+`Godot 4` `GDScript` `Shaders` `Jolt Physics` `Desarrollo con IA`
 
 ### [Tracker de Candidaturas Laborales](https://github.com/FranciscoJoseVelaPonce/tracker-v2.0)
 

@@ -46,13 +46,25 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma en CESUR, con e
 
 ## Proyectos destacados
 
-### Drowned · videojuego 3D en Godot *(en desarrollo, repositorio privado)*
+### [Drowned](https://zhargul.itch.io/drowned) · videojuego 3D en Godot *(en desarrollo)*
+
+<a href="https://zhargul.itch.io/drowned"><img src="https://img.itch.zone/aW1hZ2UvNTIyNDMwNy8zMTgyNDU5Ny5qcGc=/original/HEAN9M.jpg" alt="Drowned: menú principal con la orca y el protagonista" width="100%"></a>
+
+<table>
+  <tr>
+    <td><img src="https://img.itch.zone/aW1hZ2UvNTIyNDMwNy8zMTgyNDQ5NC5wbmc=/original/TZPREL.png" alt="Rodando por el mar dentro de la bola"></td>
+    <td><img src="https://img.itch.zone/aW1hZ2UvNTIyNDMwNy8zMTMxMzgyOS5wbmc=/original/rWe%2FC1.png" alt="Explorando una ruina a pie"></td>
+    <td><img src="https://img.itch.zone/aW1hZ2UvNTIyNDMwNy8zMTgyNDQ5Ni5wbmc=/original/iiqD4o.png" alt="Una de las paredes que hay que romper"></td>
+  </tr>
+</table>
 
 Aventura 3D cozy de introspección: un mundo inundado que representa la mente del protagonista, que rueda sobre el mar dentro de una bola de agua guiado por una orca, su consciencia. Las paredes que bloquean el camino son los atascos en su cabeza, y el jugador las rompe para avanzar.
 
 Yo me encargo del diseño del juego, la historia y las pruebas, y desarrollo el código trabajando con IA (Claude Code). Ya tiene tres capítulos, sombreados propios (océano, niebla, cielo, estilo toon), textos en español e inglés y más de 100 pruebas automáticas que se ejecutan con cada cambio.
 
 `Godot 4` `GDScript` `Shaders` `Jolt Physics` `Desarrollo con IA`
+
+[![Jugar la demo en itch.io](https://img.shields.io/badge/Jugar%20la%20demo-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://zhargul.itch.io/drowned)
 
 ### [Tracker de Candidaturas Laborales](https://github.com/FranciscoJoseVelaPonce/tracker-v2.0)
 

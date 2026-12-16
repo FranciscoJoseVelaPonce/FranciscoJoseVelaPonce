@@ -74,7 +74,7 @@ Aplicación de escritorio en JavaFX para seguir candidaturas a ofertas de empleo
 
 ### Sistema de automatización con n8n para una empresa
 
-Sistema de varios workflows en producción, hecho desde cero con ayuda de la IA:
+Sistema de varios workflows, hecho desde cero con ayuda de la IA:
 
 - Preguntas de Notion que llegan por Telegram y respuestas en audio que se transcriben y se guardan solas.
 - Notas de voz que se transcriben y un LLM asigna al cliente correcto.

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Francisco José Vela Ponce · Desarrollador de Aplicaciones Multiplataforma" width="100%">
+  <img src="banner.svg" alt="Francisco José Vela Ponce · Estudiante de DAM" width="100%">
 </p>
 
 Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma en CESUR, con experiencia real automatizando procesos de empresa con n8n e IA.
@@ -60,7 +60,7 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma en CESUR, con e
 
 Aventura 3D cozy de introspección: un mundo inundado que representa la mente del protagonista, que rueda sobre el mar dentro de una bola de agua guiado por una orca, su consciencia. Las paredes que bloquean el camino son los atascos en su cabeza, y el jugador las rompe para avanzar.
 
-Yo me encargo del diseño del juego, la historia y las pruebas, y desarrollo el código trabajando con IA (Claude Code). Ya tiene tres capítulos, sombreados propios (océano, niebla, cielo, estilo toon), textos en español e inglés y más de 100 pruebas automáticas que se ejecutan con cada cambio.
+Yo me encargo del diseño del juego, la historia y las pruebas, y desarrollo el código trabajando con IA (Claude Code). Primer capítulo jugable y los siguientes en desarrollo, con sombreados propios (océano, niebla, cielo, estilo toon), textos en español e inglés y más de 100 pruebas automáticas que se ejecutan con cada cambio.
 
 `Godot 4` `GDScript` `Shaders` `Jolt Physics` `Desarrollo con IA`
 

@@ -66,11 +66,11 @@ Yo me encargo del diseño del juego, la historia y las pruebas, y desarrollo el 
 
 [![Jugar la demo en itch.io](https://img.shields.io/badge/Jugar%20la%20demo-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://zhargul.itch.io/drowned)
 
-### [Tracker de Candidaturas Laborales](https://github.com/FranciscoJoseVelaPonce/tracker-v2.0)
+### [Tracker de Candidaturas Laborales](https://github.com/FranciscoJoseVelaPonce/TrackerV3)
 
-Aplicación de escritorio en JavaFX para seguir candidaturas a ofertas de empleo: empresas, estados del proceso y entrevistas. Hecha en pareja y por versiones: de un CSV con línea de comandos (v1.0) a MySQL con JDBC, transacciones y una interfaz completa con Scene Builder (v2.0).
+Aplicación de escritorio en JavaFX para seguir candidaturas a ofertas de empleo: empresas, contactos, entrevistas y estadísticas con gráficos. Incluye un asistente de IA local (Ollama) que redacta cartas de presentación con los datos de cada candidatura. Hecha en pareja y por versiones: de un CSV con línea de comandos (v1.0) a MySQL con JDBC (v2.0) y con Hibernate (v3.0).
 
-`Java` `JavaFX` `MySQL` `JDBC` `Docker` `JUnit 5` `Mockito`
+`Java` `JavaFX` `Hibernate` `MySQL` `Docker` `Ollama` `JUnit 5` `Mockito`
 
 ### Sistema de automatización con n8n para una empresa
 
